@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Anshika Singh | Data Science & ML Engineer</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-text">Anshika Singh</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="experience.html" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link active">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="skills.html" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content" data-aos="fade-up">
+                <h1 class="page-title">My Projects</h1>
+                <p class="page-subtitle">Real-world data science solutions and machine learning applications</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Projects</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Overview -->
+    <section class="projects-overview">
+        <div class="container">
+            <div class="overview-content" data-aos="fade-up">
+                <div class="overview-text">
+                    <h2>Portfolio Overview</h2>
+                    <p>My project portfolio showcases a diverse range of data science and machine learning applications, from predictive modeling to natural language processing. Each project demonstrates my ability to solve complex problems using data-driven approaches and deliver measurable business value.</p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">ML Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">95%+</span>
+                        <span class="stat-label">Average Accuracy</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Categories</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Categories -->
+    <section class="project-categories">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Project Categories</h2>
+                <p class="section-subtitle">Explore my work across different domains</p>
+            </div>
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn" data-filter="nlp">Natural Language Processing</button>
+                <button class="filter-btn" data-filter="analytics">Data Analytics</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="featured-projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">My most impactful data science solutions</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Sales Forecasting Model -->
+                <div class="project-card featured" data-category="ml" data-aos="fade-up" data-aos-duration="800">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('sales-forecasting')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Sales Forecasting Model</h3>
+                            <span class="project-category">Machine Learning</span>
+                        </div>
+                        <p class="project-description">
+                            Built a Random Forest model achieving 92% R² for sales prediction, providing actionable insights for marketing budget allocation and ROI optimization.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Random Forest</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Pandas</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">92%</span>
+                                <span class="metric-label">R² Score</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">0.15</span>
+                                <span class="metric-label">RMSE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Email Spam Detection -->
+                <div class="project-card featured" data-category="nlp" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('spam-detection')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Email Spam Detection</h3>
+                            <span class="project-category">NLP</span>
+                        </div>
+                        <p class="project-description">
+                            Engineered an intelligent spam detection system using TF-IDF + Multinomial Naive Bayes, achieving 95.2% accuracy with high precision and recall.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">TF-IDF</span>
+                            <span class="tech-tag">Naive Bayes</span>
+                            <span class="tech-tag">NLTK</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">95.2%</span>
+                                <span class="metric-label">Accuracy</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">0.94</span>
+                                <span class="metric-label">Precision</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car Price Prediction -->
+                <div class="project-card featured" data-category="ml" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('car-prediction')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Car Price Prediction</h3>
+                            <span class="project-category">Machine Learning</span>
+                        </div>
+                        <p class="project-description">
+                            Developed a comprehensive car price prediction model with 96.49% R² and low RMSE (0.90), leveraging advanced feature engineering and hyperparameter tuning.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Regression</span>
+                            <span class="tech-tag">Feature Engineering</span>
+                            <span class="tech-tag">Hyperparameter Tuning</span>
+                            <span class="tech-tag">GridSearchCV</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">96.49%</span>
+                                <span class="metric-label">R²</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">0.90</span>
+                                <span class="metric-label">RMSE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Unemployment Analysis -->
+                <div class="project-card" data-category="analytics" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('unemployment-analysis')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">National Unemployment Analysis</h3>
+                            <span class="project-category">Data Analytics</span>
+                        </div>
+                        <p class="project-description">
+                            Conducted comprehensive national unemployment analysis integrating multi-source data, performing time series modeling and building interactive dashboards.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Time Series</span>
+                            <span class="tech-tag">Plotly</span>
+                            <span class="tech-tag">Statistical Modeling</span>
+                            <span class="tech-tag">Data Integration</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">Interactive</span>
+                                <span class="metric-label">Dashboard</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">Multi-source</span>
+                                <span class="metric-label">Data</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Iris Classification -->
+                <div class="project-card" data-category="ml" data-aos="fade-up" data-aos-duration="800" data-aos-delay="800">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('iris-classification')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Iris Classification</h3>
+                            <span class="project-category">Machine Learning</span>
+                        </div>
+                        <p class="project-description">
+                            Achieved 96.7% accuracy in Iris Classification with Random Forest, outperforming baseline models and showcasing model optimization skills.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Classification</span>
+                            <span class="tech-tag">Random Forest</span>
+                            <span class="tech-tag">Model Optimization</span>
+                            <span class="tech-tag">Cross Validation</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">96.7%</span>
+                                <span class="metric-label">Accuracy</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">Baseline</span>
+                                <span class="metric-label">Outperformed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Budget Tracker -->
+                <div class="project-card" data-category="analytics" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1000">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-actions">
+                                <button class="action-btn" onclick="openProjectModal('budget-tracker')">
+                                    <i class="fas fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Budget Tracker</h3>
+                            <span class="project-category">Data Analytics</span>
+                        </div>
+                        <p class="project-description">
+                            Automated expense tracking and generated visual insights, improving data logging efficiency by 40% with Python and Excel integration.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Excel</span>
+                            <span class="tech-tag">Data Visualization</span>
+                            <span class="tech-tag">Automation</span>
+                        </div>
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-value">40%</span>
+                                <span class="metric-label">Efficiency Gain</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">Automated</span>
+                                <span class="metric-label">Tracking</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Process Section -->
+    <section class="project-process">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My Development Process</h2>
+                <p class="section-subtitle">How I approach data science projects</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step" data-aos="fade-up" data-aos-duration="800">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Problem Understanding</h3>
+                        <p>I start by thoroughly understanding the business problem, defining objectives, and identifying success metrics.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Data Collection & Exploration</h3>
+                        <p>Gather relevant data from multiple sources and perform exploratory data analysis to understand patterns and relationships.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Data Preprocessing</h3>
+                        <p>Clean the data, handle missing values, perform feature engineering, and prepare datasets for modeling.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Model Development</h3>
+                        <p>Select appropriate algorithms, train models, perform hyperparameter tuning, and validate performance.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-aos="fade-up" data-aos-duration="800" data-aos-delay="800">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Evaluation & Deployment</h3>
+                        <p>Evaluate model performance, create visualizations, and deploy solutions with proper documentation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Used Section -->
+    <section class="technologies-used">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Technologies & Tools</h2>
+                <p class="section-subtitle">Technologies I use to build data science solutions</p>
+            </div>
+            <div class="tech-categories">
+                <div class="tech-category" data-aos="fade-up" data-aos-duration="800">
+                    <h3>Programming Languages</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-code"></i>
+                            <span>C</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-category" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <h3>ML Libraries</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Scikit-learn</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Pandas</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-calculator"></i>
+                            <span>NumPy</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-language"></i>
+                            <span>NLTK</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-category" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <h3>Visualization</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Matplotlib</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-chart-pie"></i>
+                            <span>Seaborn</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-chart-area"></i>
+                            <span>Plotly</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Power BI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2>Interested in My Work?</h2>
+                <p>I'm always excited to discuss new projects and opportunities in data science and machine learning.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Start a Project</a>
+                    <a href="skills.html" class="btn btn-secondary">View My Skills</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Anshika Singh. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Project filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter projects
+                    projectCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+
+        // Project modal functionality
+        function openProjectModal(projectId) {
+            const modal = document.getElementById('projectModal');
+            const modalBody = document.getElementById('modalBody');
+            
+            // Project details (in a real scenario, this would come from a database)
+            const projectDetails = {
+                'sales-forecasting': {
+                    title: 'Sales Forecasting Model',
+                    description: 'A comprehensive sales forecasting solution built using Random Forest algorithm that predicts future sales with high accuracy.',
+                    details: `
+                        <h3>Project Overview</h3>
+                        <p>This project involved building a predictive model to forecast sales for a retail company. The model helps in inventory management, marketing budget allocation, and strategic planning.</p>
+                        
+                        <h3>Technical Implementation</h3>
+                        <ul>
+                            <li>Data preprocessing and feature engineering</li>
+                            <li>Random Forest regression model</li>
+                            <li>Hyperparameter tuning using GridSearchCV</li>
+                            <li>Cross-validation for model validation</li>
+                            <li>Performance metrics: R² = 92%, RMSE = 0.15</li>
+                        </ul>
+                        
+                        <h3>Business Impact</h3>
+                        <p>The model provided actionable insights for marketing budget allocation and ROI optimization, helping the company make data-driven decisions.</p>
+                        
+                        <h3>Technologies Used</h3>
+                        <p>Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn</p>
+                    `
+                },
+                'spam-detection': {
+                    title: 'Email Spam Detection System',
+                    description: 'An intelligent email classification system that accurately identifies spam emails using natural language processing techniques.',
+                    details: `
+                        <h3>Project Overview</h3>
+                        <p>Developed a machine learning system to automatically classify emails as spam or legitimate, using text processing and classification algorithms.</p>
+                        
+                        <h3>Technical Implementation</h3>
+                        <ul>
+                            <li>Text preprocessing and tokenization</li>
+                            <li>TF-IDF vectorization for feature extraction</li>
+                            <li>Multinomial Naive Bayes classifier</li>
+                            <li>Model evaluation with precision, recall, and F1-score</li>
+                            <li>Performance: 95.2% accuracy, 0.94 precision, 0.96 recall</li>
+                        </ul>
+                        
+                        <h3>Key Features</h3>
+                        <p>High accuracy in spam detection, low false positive rate, and efficient processing of large email datasets.</p>
+                        
+                        <h3>Technologies Used</h3>
+                        <p>Python, NLTK, Scikit-learn, TF-IDF, Multinomial Naive Bayes</p>
+                    `
+                }
+                // Add more project details as needed
+            };
+            
+            const project = projectDetails[projectId];
+            if (project) {
+                modalBody.innerHTML = `
+                    <h2>${project.title}</h2>
+                    <p class="project-summary">${project.description}</p>
+                    <div class="project-details">${project.details}</div>
+                `;
+                modal.style.display = 'block';
+            }
+        }
+
+        // Close modal functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const modal = document.getElementById('projectModal');
+            const closeBtn = document.querySelector('.close');
+            
+            closeBtn.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            window.addEventListener('click', function(event) {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshika Singh - Data Science & ML Engineer | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" as="style">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style">
+    
+    <!-- Loading Animation -->
+    <style>
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        
+        .loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        .loading-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 1rem;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-top: 3px solid white;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        .loading-text {
+            color: white;
+            margin-top: 1rem;
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-logo">Anshika Singh</div>
+        <div class="loading-spinner"></div>
+        <div class="loading-text">Loading Portfolio...</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-text">Anshika Singh</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="experience.html" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="skills.html" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="greeting">Hello, I'm</span>
+                        <span class="name">Anshika Singh</span>
+                        <span class="title">Data Science & ML Engineer</span>
+                    </h1>
+                    <p class="hero-description">
+                        Data Science & Analytics Professional | Python Expert | Machine Learning Specialist | Business Intelligence Analyst
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="projects.html" class="btn btn-primary">View My Work</a>
+                        <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="image-container">
+                        <div class="floating-elements">
+                            <div class="floating-icon python"><i class="fab fa-python"></i></div>
+                            <div class="floating-icon sql"><i class="fas fa-database"></i></div>
+                            <div class="floating-icon ml"><i class="fas fa-brain"></i></div>
+                            <div class="floating-icon data"><i class="fas fa-chart-line"></i></div>
+                        </div>
+                        <div class="profile-card">
+                            <div class="profile-image">
+                                <img src="anshika.png" alt="Anshika Singh - Data Science & ML Engineer" class="profile-photo">
+                                <div class="profile-overlay">
+                                    <div class="profile-badge">
+                                        <i class="fas fa-code"></i>
+                                        <span>Data Scientist</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume-section" data-aos="fade-up">
+        <div class="container">
+            <div class="resume-content">
+                <div class="resume-preview">
+                    <div class="resume-card">
+                        <div class="resume-header">
+                            <h3><i class="fas fa-file-alt"></i> My Resume</h3>
+                            <p>Download my complete resume to learn more about my experience and skills</p>
+                        </div>
+                        <div class="resume-details">
+                            <div class="resume-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <h4>BCA Student</h4>
+                                    <p>Sarala Birla University | Expected June 2026</p>
+                                </div>
+                            </div>
+                            <div class="resume-item">
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <h4>Python Expert</h4>
+                                    <p>Certified Python Programming & Advanced ML</p>
+                                </div>
+                            </div>
+                            <div class="resume-item">
+                                <i class="fas fa-chart-line"></i>
+                                <div>
+                                    <h4>Data Science Intern</h4>
+                                    <p>Oasis Infobyte | 5+ ML Projects | 95%+ Accuracy</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="resume-actions">
+                            <a href="#" class="btn btn-primary" onclick="downloadResume()">
+                                <i class="fas fa-download"></i> Download Resume
+                            </a>
+                            <a href="about.html" class="btn btn-secondary">
+                                <i class="fas fa-eye"></i> View Online
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="resume-stats">
+                    <h3>Quick Stats</h3>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-number">2026</span>
+                                <span class="stat-label">BCA Graduation</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-number">8+</span>
+                                <span class="stat-label">ML Projects</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-number">95%+</span>
+                                <span class="stat-label">Model Accuracy</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-number">5</span>
+                                <span class="stat-label">Certifications</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Overview Section -->
+    <section class="overview">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Quick Overview</h2>
+                <p class="section-subtitle">Passionate about transforming data into insights</p>
+            </div>
+            <div class="overview-content">
+                <div class="overview-text" data-aos="fade-right" data-aos-duration="800">
+                    <p class="overview-description">
+                        Aspiring Data Science and Analytics professional with hands-on experience in Python, SQL, Power BI, and machine learning. 
+                        Skilled in transforming raw data into actionable insights through predictive modeling, feature engineering, and data visualization. 
+                        Experienced in building end-to-end data science solutions and passionate about applying analytical skills to solve complex business challenges.
+                    </p>
+                    <div class="overview-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">ML Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">96.7%</span>
+                            <span class="stat-label">Best Accuracy</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Internships</span>
+                        </div>
+                    </div>
+                    <div class="overview-buttons">
+                        <a href="about.html" class="btn btn-primary">Learn More About Me</a>
+                    </div>
+                </div>
+                <div class="overview-image" data-aos="fade-left" data-aos-duration="800">
+                    <div class="image-wrapper">
+                        <div class="tech-stack">
+                            <div class="tech-item" data-tech="Python">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="tech-item" data-tech="SQL">
+                                <i class="fas fa-database"></i>
+                                <span>SQL</span>
+                            </div>
+                            <div class="tech-item" data-tech="ML">
+                                <i class="fas fa-brain"></i>
+                                <span>ML</span>
+                            </div>
+                            <div class="tech-item" data-tech="PowerBI">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Power BI</span>
+                            </div>
+                            <div class="tech-item" data-tech="AWS">
+                                <i class="fab fa-aws"></i>
+                                <span>AWS</span>
+                            </div>
+                            <div class="tech-item" data-tech="NLP">
+                                <i class="fas fa-language"></i>
+                                <span>NLP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Experience Section -->
+    <section class="featured-experience">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Featured Experience</h2>
+                <p class="section-subtitle">Building impactful data solutions</p>
+            </div>
+            <div class="experience-preview">
+                <div class="experience-card" data-aos="fade-up" data-aos-duration="800">
+                    <div class="experience-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title">Data Science Intern</h3>
+                        <span class="experience-company">Oasis Infobyte</span>
+                        <span class="experience-period">2024</span>
+                        <p class="experience-summary">
+                            Designed and deployed 5+ machine learning projects, achieving 92% R² in sales forecasting and 95.2% accuracy in spam detection.
+                        </p>
+                        <div class="experience-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">NLP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="experience-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="experience-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="experience-content">
+                        <h3 class="experience-title">Research Intern</h3>
+                        <span class="experience-company">Dilwado.com</span>
+                        <span class="experience-period">2023 – 2024</span>
+                        <p class="experience-summary">
+                            Conducted extensive research to support website content and feature development, improving user experience and engagement.
+                        </p>
+                        <div class="experience-tags">
+                            <span class="tag">Research</span>
+                            <span class="tag">Strategy</span>
+                            <span class="tag">Collaboration</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-button" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                <a href="experience.html" class="btn btn-primary">View Full Experience</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="featured-projects">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Real-world data science solutions</p>
+            </div>
+            <div class="projects-preview">
+                <div class="project-card" data-aos="fade-up" data-aos-duration="800">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sales Forecasting Model</h3>
+                        <p class="project-description">
+                            Built a Random Forest model achieving 92% R² for sales prediction, providing actionable insights for marketing budget allocation.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Random Forest</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                        </div>
+                        <div class="project-metrics">
+                            <span class="metric">92% R² Score</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Email Spam Detection</h3>
+                        <p class="project-description">
+                            Engineered an intelligent spam detection system using TF-IDF + Multinomial Naive Bayes, achieving 95.2% accuracy.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">TF-IDF</span>
+                            <span class="tech-tag">Naive Bayes</span>
+                        </div>
+                        <div class="project-metrics">
+                            <span class="metric">95.2% Accuracy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="project-image">
+                        <div class="project-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Car Price Prediction</h3>
+                        <p class="project-description">
+                            Developed a comprehensive car price prediction model with 96.49% R² and low RMSE (0.90), leveraging advanced feature engineering.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Regression</span>
+                            <span class="tech-tag">Feature Engineering</span>
+                            <span class="tech-tag">Hyperparameter Tuning</span>
+                        </div>
+                        <div class="project-metrics">
+                            <span class="metric">96.49% R²</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-button" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                <a href="projects.html" class="btn btn-primary">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Preview Section -->
+    <section class="skills-preview">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Technical Skills</h2>
+                <p class="section-subtitle">Technologies I work with</p>
+            </div>
+            <div class="skills-showcase">
+                <div class="skill-category" data-aos="fade-up" data-aos-duration="800">
+                    <div class="category-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3 class="category-title">Programming</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="category-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="category-title">Data Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">NLP</span>
+                        <span class="skill-tag">Data Visualization</span>
+                        <span class="skill-tag">Statistics</span>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="category-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Google Cloud</span>
+                        <span class="skill-tag">MS Excel</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-button" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                <a href="skills.html" class="btn btn-primary">View All Skills</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Preview Section -->
+    <section class="education-preview">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Education</h2>
+                <p class="section-subtitle">Academic journey</p>
+            </div>
+            <div class="education-showcase">
+                <div class="education-card" data-aos="fade-up" data-aos-duration="800">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3 class="education-title">Bachelor of Computer Applications (BCA)</h3>
+                        <span class="education-institution">Sarala Birla University</span>
+                        <span class="education-period">Expected June 2026</span>
+                    </div>
+                </div>
+                <div class="education-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-content">
+                        <h3 class="education-title">Higher Secondary (12th)</h3>
+                        <span class="education-institution">D.A.V Public School, Kathara, Bokaro (CBSE)</span>
+                        <span class="education-period">2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Preview Section -->
+    <section class="contact-preview">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's collaborate on your next data project</p>
+            </div>
+            <div class="contact-showcase">
+                <div class="contact-info" data-aos="fade-right" data-aos-duration="800">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Ranchi, Jharkhand, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+91 8210222323</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>anshikaasingh0007@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta" data-aos="fade-left" data-aos-duration="800">
+                    <h3>Ready to work together?</h3>
+                    <p>I'm always interested in new opportunities and exciting projects. Let's discuss how we can collaborate!</p>
+                    <a href="contact.html" class="btn btn-primary">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Anshika Singh. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

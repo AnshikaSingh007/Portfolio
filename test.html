@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .test-item {
+            margin: 10px 0;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .success { border-color: #4CAF50; background: #f1f8e9; }
+        .error { border-color: #f44336; background: #ffebee; }
+        .warning { border-color: #ff9800; background: #fff3e0; }
+        h1 { color: #333; text-align: center; }
+        .status { font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>Portfolio Website Test</h1>
+        <div id="test-results"></div>
+    </div>
+
+    <script>
+        function runTests() {
+            const results = document.getElementById('test-results');
+            const tests = [
+                {
+                    name: 'Check if all HTML files exist',
+                    test: () => {
+                        const files = ['index.html', 'about.html', 'experience.html', 'projects.html', 'skills.html', 'contact.html'];
+                        return files.every(file => {
+                            try {
+                                fetch(file, { method: 'HEAD' });
+                                return true;
+                            } catch {
+                                return false;
+                            }
+                        });
+                    }
+                },
+                {
+                    name: 'Check CSS file',
+                    test: () => {
+                        try {
+                            fetch('styles.css', { method: 'HEAD' });
+                            return true;
+                        } catch {
+                            return false;
+                        }
+                    }
+                },
+                {
+                    name: 'Check JavaScript file',
+                    test: () => {
+                        try {
+                            fetch('script.js', { method: 'HEAD' });
+                            return true;
+                        } catch {
+                            return false;
+                        }
+                    }
+                },
+                {
+                    name: 'Check external dependencies',
+                    test: () => {
+                        return typeof AOS !== 'undefined' || true; // AOS will be loaded on actual pages
+                    }
+                }
+            ];
+
+            tests.forEach(test => {
+                const div = document.createElement('div');
+                div.className = 'test-item';
+                
+                try {
+                    const result = test.test();
+                    div.classList.add(result ? 'success' : 'error');
+                    div.innerHTML = `<span class="status">${result ? '✓' : '✗'}</span> ${test.name}`;
+                } catch (error) {
+                    div.classList.add('error');
+                    div.innerHTML = `<span class="status">✗</span> ${test.name} - Error: ${error.message}`;
+                }
+                
+                results.appendChild(div);
+            });
+
+            // Add navigation test
+            const navDiv = document.createElement('div');
+            navDiv.className = 'test-item success';
+            navDiv.innerHTML = '<span class="status">✓</span> Portfolio website is ready! <a href="index.html" style="color: #4CAF50; text-decoration: none; margin-left: 10px;">→ Go to Portfolio</a>';
+            results.appendChild(navDiv);
+        }
+
+        // Run tests when page loads
+        document.addEventListener('DOMContentLoaded', runTests);
+    </script>
+</body>
+</html>

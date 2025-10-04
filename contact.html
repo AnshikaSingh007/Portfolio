@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Anshika Singh | Data Science & ML Engineer</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" class="logo-text">Anshika Singh</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="experience.html" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="skills.html" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content" data-aos="fade-up">
+                <h1 class="page-title">Get In Touch</h1>
+                <p class="page-subtitle">Let's collaborate on your next data science project</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Contact</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <h2>Ready to Work Together?</h2>
+                <p>I'm always excited to discuss new opportunities, collaborate on interesting projects, or simply chat about data science and machine learning. Whether you have a project in mind, want to discuss potential opportunities, or just want to connect, I'd love to hear from you!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right" data-aos-duration="800">
+                    <h2>Contact Information</h2>
+                    <p>Feel free to reach out through any of these channels. I typically respond within 24 hours.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p>Ranchi, Jharkhand, India</p>
+                                <span class="contact-note">Available for remote work worldwide</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+918210222323">+91 8210222323</a></p>
+                                <span class="contact-note">Available 9 AM - 6 PM IST</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p><a href="mailto:anshikaasingh0007@gmail.com">anshikaasingh0007@gmail.com</a></p>
+                                <span class="contact-note">Best way to reach me for detailed discussions</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>LinkedIn</h4>
+                                <p><a href="#" target="_blank">Connect with me</a></p>
+                                <span class="contact-note">Professional networking and updates</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container" data-aos="fade-left" data-aos-duration="800">
+                    <div class="form-header">
+                        <h3>Send me a message</h3>
+                        <p>I'd love to hear about your project or opportunity</p>
+                    </div>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 1234567890">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="project">Project Collaboration</option>
+                                    <option value="opportunity">Job Opportunity</option>
+                                    <option value="consultation">Data Science Consultation</option>
+                                    <option value="networking">Networking</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project, opportunity, or just say hello!" rows="6" required></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">I'd like to receive updates about your latest projects and insights</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                Sending...
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Section -->
+    <section class="availability">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My Availability</h2>
+                <p class="section-subtitle">When and how I'm available for projects</p>
+            </div>
+            <div class="availability-grid">
+                <div class="availability-card" data-aos="fade-up" data-aos-duration="800">
+                    <div class="availability-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Response Time</h3>
+                    <p>I typically respond to emails and messages within 24 hours. For urgent matters, feel free to call me directly.</p>
+                </div>
+                <div class="availability-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="availability-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <h3>Project Timeline</h3>
+                    <p>I'm currently available for new projects and opportunities. Let's discuss your timeline and requirements.</p>
+                </div>
+                <div class="availability-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="availability-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Remote Work</h3>
+                    <p>I'm comfortable working remotely and can collaborate with teams across different time zones.</p>
+                </div>
+                <div class="availability-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                    <div class="availability-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Consultation</h3>
+                    <p>Available for data science consultations, project reviews, and technical discussions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What I Can Help With -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">How I Can Help You</h2>
+                <p class="section-subtitle">Services and expertise I can offer</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Machine Learning Projects</h3>
+                    <p>End-to-end ML solutions including data preprocessing, model development, training, and deployment.</p>
+                    <ul>
+                        <li>Predictive Modeling</li>
+                        <li>Classification & Regression</li>
+                        <li>Model Optimization</li>
+                        <li>Performance Evaluation</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Data Analysis & Visualization</h3>
+                    <p>Comprehensive data analysis with compelling visualizations to drive business insights.</p>
+                    <ul>
+                        <li>Exploratory Data Analysis</li>
+                        <li>Statistical Analysis</li>
+                        <li>Interactive Dashboards</li>
+                        <li>Business Intelligence</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Natural Language Processing</h3>
+                    <p>Text analysis and NLP solutions for content processing and language understanding.</p>
+                    <ul>
+                        <li>Text Classification</li>
+                        <li>Sentiment Analysis</li>
+                        <li>Document Processing</li>
+                        <li>Language Models</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Data Pipeline Development</h3>
+                    <p>Automated data processing pipelines for efficient data handling and analysis.</p>
+                    <ul>
+                        <li>ETL Processes</li>
+                        <li>Data Cleaning</li>
+                        <li>Automation Scripts</li>
+                        <li>Data Integration</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="800">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Consultation & Training</h3>
+                    <p>Expert guidance and training on data science concepts and best practices.</p>
+                    <ul>
+                        <li>Technical Consultation</li>
+                        <li>Code Review</li>
+                        <li>Best Practices</li>
+                        <li>Knowledge Transfer</li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="1000">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Research & Development</h3>
+                    <p>Custom research solutions and experimental approaches to solve unique data challenges.</p>
+                    <ul>
+                        <li>Custom Algorithms</li>
+                        <li>Experimental Design</li>
+                        <li>Proof of Concepts</li>
+                        <li>Innovation Projects</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Common questions about working with me</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-duration="800">
+                    <div class="faq-question">
+                        <h3>What types of projects do you work on?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I work on a wide range of data science projects including machine learning model development, data analysis and visualization, natural language processing, predictive modeling, and business intelligence solutions. I'm particularly experienced in Python-based projects and have worked on everything from sales forecasting to spam detection systems.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>What's your typical project timeline?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Project timelines vary depending on complexity and scope. Simple data analysis projects might take 1-2 weeks, while comprehensive machine learning solutions could take 4-8 weeks. I always provide detailed project estimates after understanding your requirements and can work within your timeline constraints.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>Do you work with teams or just individually?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I'm comfortable working both individually and as part of a team. I have experience collaborating with cross-functional teams including developers, designers, and business stakeholders. I can integrate seamlessly into existing workflows and communication systems.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                    <div class="faq-question">
+                        <h3>What's your communication style?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I believe in clear, regular communication throughout the project lifecycle. I provide regular updates, explain technical concepts in accessible terms, and ensure all stakeholders understand the progress and outcomes. I'm responsive to feedback and always available for questions or discussions.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-duration="800" data-aos-delay="800">
+                    <div class="faq-question">
+                        <h3>Do you provide ongoing support after project completion?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, I provide comprehensive documentation and training materials for all projects. I'm also available for ongoing support, maintenance, and enhancements. I believe in building long-term relationships and ensuring your data science solutions continue to deliver value.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2>Let's Start Something Amazing</h2>
+                <p>Ready to transform your data into actionable insights? I'm excited to discuss your project and explore how we can work together to achieve your goals.</p>
+                <div class="cta-buttons">
+                    <a href="mailto:anshikaasingh0007@gmail.com" class="btn btn-primary">Send Email</a>
+                    <a href="tel:+918210222323" class="btn btn-secondary">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Anshika Singh. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // FAQ functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                const answer = item.querySelector('.faq-answer');
+                const icon = question.querySelector('i');
+                
+                question.addEventListener('click', function() {
+                    const isOpen = answer.style.display === 'block';
+                    
+                    // Close all other FAQ items
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.querySelector('.faq-answer').style.display = 'none';
+                            otherItem.querySelector('.faq-question i').style.transform = 'rotate(0deg)';
+                        }
+                    });
+                    
+                    // Toggle current item
+                    if (isOpen) {
+                        answer.style.display = 'none';
+                        icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        answer.style.display = 'block';
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+        });
+
+        // Enhanced form handling
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contactForm');
+            if (form) {
+                const submitBtn = form.querySelector('.submit-btn');
+                const btnText = submitBtn.querySelector('.btn-text');
+                const btnLoading = submitBtn.querySelector('.btn-loading');
+                
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Show loading state
+                    btnText.style.display = 'none';
+                    btnLoading.style.display = 'inline-flex';
+                    submitBtn.disabled = true;
+                    
+                    // Simulate form submission (replace with actual form handling)
+                    setTimeout(() => {
+                        // Show success message
+                        showNotification('Message sent successfully! I\'ll get back to you within 24 hours.', 'success');
+                        
+                        // Reset form
+                        form.reset();
+                        
+                        // Reset button state
+                        btnText.style.display = 'inline';
+                        btnLoading.style.display = 'none';
+                        submitBtn.disabled = false;
+                    }, 2000);
+                });
+            }
+        });
+
+        // Notification system
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = `notification notification-${type}`;
+            notification.textContent = message;
+            
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 20px;
+                background: ${type === 'success' ? '#10b981' : type === 'error' ? '#ef4444' : '#6366f1'};
+                color: white;
+                padding: 1rem 1.5rem;
+                border-radius: 0.5rem;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+                z-index: 10000;
+                transform: translateX(100%);
+                transition: transform 0.3s ease-out;
+                max-width: 400px;
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(0)';
+            }, 100);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(100%)';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 4000);
+        }
+    </script>
+</body>
+</html>
